@@ -1,0 +1,35 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Pradip2026\\Councelling_Project\\cet-counselling-mern\\server\\logs\\.dd466c3dd807bb3d217861e9c3f0e8ad6d945fb2-audit.json",
+    "files": [
+        {
+            "date": 1782066300980,
+            "name": "C:\\Pradip2026\\Councelling_Project\\cet-counselling-mern\\server\\logs\\app-2026-06-21.log",
+            "hash": "ba2386b7ccd2762131c0ba8e0f5a7c6a45daee904dac6cd819c94ffe60e44fce"
+        },
+        {
+            "date": 1782067199536,
+            "name": "C:\\Pradip2026\\Councelling_Project\\cet-counselling-mern\\server\\logs\\app-2026-06-22.log",
+            "hash": "b9085699aff5e99851ff902cb0f9fe64aca869d5353c3ce918c5b66cd9f2cfa0"
+        },
+        {
+            "date": 1782324113014,
+            "name": "C:\\Pradip2026\\Councelling_Project\\cet-counselling-mern\\server\\logs\\app-2026-06-24.log",
+            "hash": "3115c3ea839f7e6975b6c2d3d1239714e6df0a50f9e44892e6ee8c41ca6eb829"
+        },
+        {
+            "date": 1782325833926,
+            "name": "C:\\Pradip2026\\Councelling_Project\\cet-counselling-mern\\server\\logs\\app-2026-06-25.log",
+            "hash": "440df27812af6d4173aae7d0f5aae62e39241238ab9ea9d23d9d2987ef5dbd7f"
+        },
+        {
+            "date": 1782412248639,
+            "name": "C:\\Pradip2026\\Councelling_Project\\cet-counselling-mern\\server\\logs\\app-2026-06-26.log",
+            "hash": "31d647859dc8631a5810bfcc061e2b0f14141de461bc0d29b1e7280ed2cc4969"
+        }
+    ],
+    "hashType": "sha256"
+}
