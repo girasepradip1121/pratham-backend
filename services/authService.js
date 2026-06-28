@@ -29,6 +29,9 @@ class AuthService {
         name = payload.name;
         googleId = payload.sub;
       }
+      if (email) {
+        email = email.toLowerCase().trim();
+      }
     } catch (err) {
       logger.error('Google token verification failed', err);
       throw new AppError('Google authentication failed', 401);

@@ -12,12 +12,13 @@ class DocumentService {
     }
 
     const plan = student.plan || 'FREE';
+    const upperPlan = plan.toUpperCase();
 
     // Premium plan gatekeeping and visibility resolution
     const allowedVisibilities = ['All'];
-    if (plan === 'SILVER') {
+    if (upperPlan === 'SILVER') {
       allowedVisibilities.push('Silver');
-    } else if (plan === 'PLATINUM') {
+    } else if (upperPlan !== 'FREE' || student.studentStatus === 'Paid' || student.paymentStatus === 'Paid') {
       allowedVisibilities.push('Silver', 'Platinum');
     }
 

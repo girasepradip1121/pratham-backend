@@ -7,7 +7,14 @@ class StudentRepo {
   }
 
   async findByEmail(email) {
-    return Student.findOne({ where: { email } });
+    if (!email) return null;
+    return Student.findOne({
+      where: {
+        email: {
+          [Op.iLike]: email.trim()
+        }
+      }
+    });
   }
 
   async findByGoogleId(googleId) {
@@ -16,7 +23,13 @@ class StudentRepo {
 
   async findByEmailOrGoogleId(email, googleId) {
     const conditions = [];
-    if (email) conditions.push({ email });
+    if (email) {
+      conditions.push({
+        email: {
+          [Op.iLike]: email.trim()
+        }
+      });
+    }
     if (googleId) conditions.push({ googleId });
     
     if (conditions.length === 0) return null;
